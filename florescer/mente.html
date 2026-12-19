@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuidar da mente | Florescer</title>
+<meta name="description" content="Check-in de bem-estar, respiração guiada e onde buscar apoio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+<div class="barra">
+<a class="marca" href="index.html">Florescer</a>
+<nav aria-label="Principal"><a href="exames.html">Exames</a><a href="mente.html">Mente</a><a href="protecao.html">Proteção</a><a href="sobre.html">Sobre</a></nav>
+</div>
+<button id="saida" class="saida" type="button">Saída rápida</button>
+</header>
+<main id="conteudo">
+<h1>Cuidar da mente</h1>
+<p class="lead">Um check-in rápido para você se observar. Suas respostas não são salvas nem enviadas a ninguém.</p>
+<form id="checkin" novalidate>
+<div id="perguntas"></div>
+<fieldset class="pergunta"><legend>Opcional: você tem pensado em se machucar ou em não querer mais viver?</legend>
+<label><input type="radio" name="risco" value="sim">Sim</label>
+<label><input type="radio" name="risco" value="nao">Não</label>
+<label><input type="radio" name="risco" value="nr">Prefiro não responder</label></fieldset>
+<div id="erro" class="msg erro" role="alert" hidden></div>
+<button class="botao" type="submit">Ver meu resultado</button>
+</form>
+<div id="ajuda-urgente" class="ajuda" tabindex="-1" hidden>
+<h2 style="margin-top:0">Você não precisa passar por isso sozinha.</h2>
+<p>Ligue para o <strong>CVV, no 188</strong> (24 horas, gratuito). Se estiver em perigo agora, ligue <strong>192</strong> (SAMU) ou <strong>190</strong>. Você também pode ir à UBS ou a um CAPS.</p>
+</div>
+<div id="resultado" class="msg" tabindex="-1" hidden><p></p><p class="nota">Isto não é um teste de diagnóstico e não substitui profissional de saúde.</p></div>
+
+<h2>Respiração guiada</h2>
+<p>Inspire por 4 segundos, segure por 4 e solte por 6. Repita algumas vezes, no seu ritmo.</p>
+<div id="circulo" class="circulo" aria-hidden="true"></div>
+<p id="resp-texto" role="status">Pronto quando você estiver.</p>
+<button id="resp-btn" class="botao sec" type="button">Começar</button>
+
+<h2>Para entender o que você sente</h2>
+<details><summary>Ansiedade e sobrecarga</summary><p>Sinais: coração acelerado, tensão, pensamentos que não param, cansaço de acumular tarefas dentro e fora de casa. O que pode ajudar: dividir tarefas, pausas curtas, dormir bem, conversar com alguém de confiança. Quando procurar a UBS ou o CAPS: se isso atrapalha seu dia a dia por semanas.</p></details>
+<details><summary>Depressão pós-parto e baby blues</summary><p>O baby blues é uma tristeza passageira nos primeiros dias após o parto. Se a tristeza, o choro ou o desânimo duram mais de duas semanas, ou dificultam cuidar de você e do bebê, procure a UBS: o cuidado existe e funciona.</p></details>
+<details><summary>Luto</summary><p>Sentir dor, raiva e cansaço depois de uma perda é natural, e cada pessoa vive no seu tempo. Procure apoio se a dor impedir sua rotina por muito tempo ou se você se sentir sem saída.</p></details>
+<details><summary>Menopausa e saúde mental</summary><p>As mudanças hormonais podem afetar sono, humor e ansiedade. Não é frescura. Fale com a UBS sobre o que você sente, porque há formas de cuidar.</p></details>
+
+<h2>Onde buscar ajuda</h2>
+<p><strong>UBS:</strong> primeiro atendimento e encaminhamentos. <strong>CAPS:</strong> Centro de Atenção Psicossocial, para sofrimento mental mais intenso. <strong>CVV 188:</strong> conversa de apoio emocional, 24 horas. O SUS oferece atendimento psicológico gratuito; a forma de acesso varia por cidade.</p>
+</main>
+<footer class="rodape">
+<p><strong>Projeto de demonstração.</strong> Usa apenas dados fictícios e não substitui profissionais de saúde.</p>
+<p>Violência contra a mulher: <strong>180</strong>. Polícia: <strong>190</strong>. SAMU: <strong>192</strong>. Apoio emocional (CVV): <strong>188</strong>.</p>
+</footer>
+<script src="js/app.js"></script>
+<script src="js/mente.js"></script>
+</body>
+</html>

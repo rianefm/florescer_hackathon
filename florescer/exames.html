@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meus exames | Florescer</title>
+<meta name="description" content="Veja os exames preventivos do SUS para a sua idade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+<div class="barra">
+<a class="marca" href="index.html">Florescer</a>
+<nav aria-label="Principal"><a href="exames.html">Exames</a><a href="mente.html">Mente</a><a href="protecao.html">Proteção</a><a href="sobre.html">Sobre</a></nav>
+</div>
+<button id="saida" class="saida" type="button">Saída rápida</button>
+</header>
+<main id="conteudo">
+<h1>Meus exames</h1>
+<p class="lead">Diga sua idade e veja o que o SUS oferece para você. Não pedimos nome nem nenhum outro dado.</p>
+<label for="idade">Quantos anos você tem?</label>
+<input id="idade" type="number" inputmode="numeric" min="10" max="100">
+<p><button class="botao" id="ver" type="button">Ver meus exames</button></p>
+<div id="erro" class="msg erro" role="alert" hidden></div>
+<p id="resumo" class="msg" role="status" hidden></p>
+<ol class="caule" id="caule" aria-label="Linha do tempo de exames"></ol>
+<p class="msg">Em qualquer idade, se notar uma alteração na mama (nódulo, secreção ou mudança na pele), procure a UBS sem esperar o exame de rotina.</p>
+<p class="nota">Fonte: Ministério da Saúde e INCA, conferido em dezembro de 2026. As regras podem mudar e a oferta varia por município. Confirme na sua UBS. Informação geral, não substitui consulta com profissional de saúde.</p>
+
+<h2>O que mudou no exame do colo do útero</h2>
+<p>O teste DNA-HPV procura o vírus HPV, principal causa do câncer do colo do útero, antes que apareçam alterações nas células. A coleta é feita de forma parecida com a do Papanicolau. Por ser mais sensível, o intervalo entre os exames pode ser maior quando o resultado é negativo. A vacina contra o HPV não substitui o exame preventivo.</p>
+
+<h2>Seu lembrete</h2>
+<p>Escolha o exame e uma data para lembrar de marcar ou conferir na UBS. O arquivo é criado no seu aparelho: seus dados não saem dele.</p>
+<label for="lembrete-exame">Exame</label>
+<select id="lembrete-exame"></select>
+<label for="lembrete-data">Data do lembrete</label>
+<input id="lembrete-data" type="date">
+<p style="margin-top:1rem"><button class="botao sec" id="baixar" type="button">Baixar lembrete para a agenda</button></p>
+<p id="lembrete-msg" class="msg" role="status" hidden></p>
+
+<h2>Dúvidas comuns</h2>
+<details><summary>Onde faço esses exames pelo SUS?</summary><p>Comece pela UBS (posto de saúde) do seu bairro. Ela explica como agendar e para onde encaminhar. O fluxo varia por cidade.</p></details>
+<details><summary>O exame dói?</summary><p>Pode causar desconforto passageiro, mas costuma ser rápido. Se você tiver medo ou dor, avise o profissional: ele pode ajustar o atendimento.</p></details>
+<details><summary>Existe algum preparo?</summary><p>Em geral, orienta-se não fazer o exame do colo do útero menstruada e evitar relação sexual, duchas e cremes vaginais nas 48 horas anteriores. Para a mamografia, muitos serviços sugerem marcar logo depois da menstruação, quando as mamas costumam estar menos sensíveis. Confirme as orientações com a UBS.</p></details>
+</main>
+<footer class="rodape">
+<p><strong>Projeto de demonstração.</strong> Usa apenas dados fictícios e não substitui profissionais de saúde.</p>
+<p>Violência contra a mulher: <strong>180</strong>. Polícia: <strong>190</strong>. SAMU: <strong>192</strong>. Apoio emocional (CVV): <strong>188</strong>.</p>
+</footer>
+<script src="js/app.js"></script>
+<script src="js/exames.js"></script>
+</body>
+</html>
