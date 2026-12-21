@@ -1,4 +1,4 @@
-// Regras de rastreamento no SUS (Ministério da Saúde e INCA). Confira se mudaram antes de publicar.
+// Regras de rastreamento no SUS (Ministério da Saúde e INCA). 
 const EXAMES = [
   { id: "colo", de: 25, ate: 64, nome: "Exame do colo do útero (teste DNA-HPV ou Papanicolau)",
     quando: "Com resultado negativo no teste DNA-HPV, repetir em 5 anos.",
