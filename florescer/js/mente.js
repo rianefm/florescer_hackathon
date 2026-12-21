@@ -17,7 +17,7 @@ PERGUNTAS.forEach((p, i) => {
 const NIVEIS = [
   "Parece um período mais tranquilo. Continue cuidando de si: sono, pausas e conversas ajudam a manter o equilíbrio.",
   "Vale cuidar de si com atenção e conversar com alguém de confiança. Se esse cansaço continuar, a UBS pode orientar você.",
-  "O que você descreveu merece apoio. Procure a UBS ou um CAPS para conversar com um profissional. Você não precisa resolver isso sozinha."
+  "O que você descreveu merece apoio. Procure a UBS ou um CAPS para conversar com um profissional. Você não precisa resolver isso sozinha. Se estiver muito difícil agora, ligue para o CVV: 188."
 ];
 
 document.getElementById("checkin").addEventListener("submit", e => {
