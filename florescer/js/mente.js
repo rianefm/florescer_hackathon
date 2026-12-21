@@ -22,6 +22,7 @@ const NIVEIS = [
 
 document.getElementById("checkin").addEventListener("submit", e => {
   e.preventDefault();
+  document.getElementById("erro").hidden = true;
   const f = e.target;
   let soma = 0;
   for (let i = 0; i < PERGUNTAS.length; i++) {
