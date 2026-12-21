@@ -48,7 +48,9 @@ document.getElementById("ver").addEventListener("click", () => {
   resumo.hidden = false;
   resumo.textContent = vale.length
     ? "Para quem tem " + idade + " anos, estes exames se aplicam: " + vale.map(e => e.nome).join("; ") + "."
-    : "Para " + idade + " anos, as regras abaixo não preveem exame de rotina. Converse com a UBS sobre o que é melhor para você.";
+    : idade > 74
+      ? "Acima de 74 anos, a mamografia é decidida em conjunto com um profissional de saúde, considerando a saúde geral e a expectativa de vida. Converse na UBS."
+      : "Para " + idade + " anos, as regras abaixo não preveem exame de rotina. Converse com a UBS sobre o que é melhor para você.";
 });
 
 // Lembrete em arquivo .ics gerado no próprio navegador (nada vai para servidor).
@@ -73,6 +75,8 @@ document.getElementById("baixar").addEventListener("click", () => {
   msg.textContent = "Lembrete baixado. Abra o arquivo para adicionar à sua agenda.";
 });
 
-document.getElementById("lembrete-data").min = new Date().toISOString().slice(0, 10);
+const hoje = new Date();
+document.getElementById("lembrete-data").min =
+  new Date(hoje.getTime() - hoje.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 desenhar(null);
 opcoesLembrete(null);
