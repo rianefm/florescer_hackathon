@@ -24,7 +24,7 @@ O site tem três frentes de cuidado e uma página institucional:
 ## Decisões de projeto
 
 - **Sem cadastro e sem back-end:** o site não pede dados pessoais e não envia o que a pessoa digita a nenhum servidor. O lembrete de exame é gerado no próprio aparelho.
-- **Saída rápida:** botão para sair do site com rapidez, pensado para quem precisa de discrição. Ele não apaga todo o histórico do navegador, e isso está dito no próprio site.
+- **Saída rápida:** botão (ou a tecla Esc pressionada 3 vezes) que leva a outra página, pensado para quem precisa de discrição. Não apaga o histórico, e o botão Voltar ainda pode mostrar páginas do site visitadas antes. Isso está dito no próprio site.
 - **Telefones sempre visíveis:** 180 (violência contra a mulher), 190 (polícia), 192 (SAMU) e 188 (CVV), no rodapé de todas as páginas.
 - **Acessibilidade:** link "Ir para o conteúdo", fonte de alta legibilidade (Atkinson Hyperlegible), linguagem simples e layout responsivo para celular.
 
